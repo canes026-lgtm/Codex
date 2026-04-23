@@ -1,0 +1,5 @@
+date,amount,category,bank_account,description
+2026-01-10,-1200,rent,Operating,Rent payment
+2026-01-31,-900,payroll_tax,Operating,Payroll tax
+2026-02-27,-850,utilities,Operating,Utilities payment
+2026-03-28,-1510,insurance,Operating,Insurance payment
